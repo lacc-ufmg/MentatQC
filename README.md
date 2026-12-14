@@ -64,7 +64,39 @@ flowchart TD
 
 ## Installation
 
-Installation instructions will be provided here.
+### Prerequisites
+
+- Linux or Windows Subsystem for Linux (WSL)
+- Git
+- Miniforge with Mamba
+
+### Clone the repository
+
+```bash
+git clone https://github.com/lacc-ufmg/MentatQC.git
+cd MentatQC
+```
+
+### Create the computational environment
+
+```bash
+mamba env create -f environment.yml
+```
+
+### Activate the environment
+
+```bash
+mamba activate Mentat
+```
+
+### Verify the installation
+
+```bash
+python --version
+xtb --version
+psi4 --version
+obabel -V
+```
 
 ## Usage
 
