@@ -45,4 +45,3 @@ software versions, execution command, and error messages.
 
 All contributions to MentatQC must comply with the
 GNU General Public License v3.0 (GPL-3.0).
-<img width="1894" height="835" alt="image" src="https://github.com/user-attachments/assets/12eaa1f3-854b-4943-9e9b-522f1a22b269" />
