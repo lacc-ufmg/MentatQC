@@ -7,9 +7,9 @@
 <p align="center">
   <strong>Automated Computational Chemistry Framework</strong>
 </p>
-# MentatQC
 
-<div align="center">
+
+
 
 ## Automated Computational Chemistry Framework
 
