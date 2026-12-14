@@ -467,7 +467,64 @@ python source/runxtb.py --help
 python source/programa_runpsi4.py --help
 python source/mol2creator.py --help
 ```
+## Practical Examples
 
+MentatQC provides two complementary examples to demonstrate
+its computational capabilities, ranging from simple molecular
+systems to a real-world scientific application.
+
+### Example I — Basic Molecular Dataset
+
+A small dataset containing five representative organic molecules
+is provided for introductory purposes and installation testing.
+
+The dataset includes:
+
+- Ethanol
+- Acetic acid
+- Benzene
+- Paracetamol
+- Caffeine
+
+This example allows users to explore the computational modules
+without requiring extensive computational resources.
+
+**Dataset:** [Basic Molecular Dataset](examples/basic/molecules.csv)
+
+### Example II — Human Kynurenine 3-Monooxygenase (hKMO) Inhibitors
+
+[![DOI](https://img.shields.io/badge/DOI-10.1021%2Facsomega.5c03404-blue)](https://doi.org/10.1021/acsomega.5c03404)
+
+This scientific case study provides a molecular dataset of human
+kynurenine 3-monooxygenase (hKMO) inhibitors associated with
+research published in ACS Omega in 2025.
+
+The dataset illustrates the application of MentatQC to
+computational medicinal chemistry and molecular modeling,
+including:
+
+- Automated molecular structure preparation.
+- Semiempirical geometry optimization.
+- Quantum chemical calculations.
+- Electronic property extraction.
+- RESP atomic charge calculations.
+- MOL2 file generation.
+
+**Dataset:** [hKMO Inhibitors](examples/hKMO/dataset.csv)
+
+#### Associated Publication
+
+*First 4D-QSAR Study of Human Kynurenine 3 Monooxygenase (hKMO)
+Inhibitors: Integrating Chemical Space Networks and an Explainable
+Artificial Intelligence Platform for Neurodegenerative Disease
+Drug Discovery.*
+
+**ACS Omega**, 2025, **10**, 39751–39762.
+
+**DOI:** [10.1021/acsomega.5c03404](https://doi.org/10.1021/acsomega.5c03404)
+
+Users employing this dataset in their research are encouraged
+to cite the associated publication.
 
 ## Scientific Applications
 
