@@ -20,28 +20,66 @@
 
 ## Overview
 
-MentatQC is a modular computational chemistry framework designed
+MentatQC is a modular computational chemistry framework developed
 to automate molecular structure preparation, geometry optimization,
 and electronic structure calculations.
 
-By integrating established computational chemistry tools into a
-unified workflow, MentatQC aims to improve efficiency,
-reproducibility, and standardization in molecular modeling studies.
+The framework integrates molecular mechanics, semiempirical methods,
+and quantum chemical calculations through established computational
+tools, including Open Babel, xTB, and Psi4. Its modular architecture
+enables users to perform individual computational tasks or combine
+them into a comprehensive molecular modeling workflow.
 
-The framework was developed to facilitate computational studies
-involving molecular systems, reducing manual intervention and
-providing a systematic approach to computational chemistry workflows.
+MentatQC aims to reduce manual intervention, standardize computational
+procedures, and improve the reproducibility of molecular modeling
+studies, facilitating the processing of molecular datasets and the
+extraction of electronic and structural properties.
 
 ## Key Features
 
-- Automated molecular structure preparation.
-- Molecular geometry optimization.
-- Integration with Open Babel, xTB, and Psi4.
-- Semiempirical and quantum chemical calculations.
-- Automated extraction of molecular properties.
-- Modular computational architecture.
-- Standardized input and output files.
-- Reproducible computational workflows.
+### Molecular Preparation
+
+- Molecular structure generation from SMILES.
+- Molecular dataset input through CSV and XLSX files.
+- Automatic hydrogen addition.
+- Molecular mechanics optimization using the MMFF94 force field.
+
+### Geometry Optimization
+
+- Semiempirical geometry optimization using xTB.
+- Automated processing of molecular datasets.
+- Individual computational log files.
+
+### Quantum Chemistry
+
+- Integration with the Psi4 quantum chemistry package.
+- Geometry optimization and single-point energy calculations.
+- User-defined computational methods and basis sets.
+- Configurable computational resources.
+
+### Electronic Properties
+
+- HOMO and LUMO orbital energies.
+- HOMO–LUMO energy gap.
+- SCF total energy.
+- Electric dipole moment.
+- Electric quadrupole moment.
+- Dipole polarizability tensor.
+- Electrostatic potential (ESP).
+- Restrained electrostatic potential (RESP) atomic charges.
+
+### File Management
+
+- Molecular structure conversion between XYZ and MOL2 formats.
+- Assignment of externally calculated atomic charges to MOL2 files.
+- Structured electronic property output in JSON format.
+- Standardized molecular geometry and atomic charge files.
+
+### Application Development
+
+A standalone executable application is currently under development
+to improve accessibility and facilitate the use of MentatQC.
+
 
 ## Computational Workflow
 
