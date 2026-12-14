@@ -83,15 +83,89 @@ to improve accessibility and facilitate the use of MentatQC.
 
 ## Computational Workflow
 
+The MentatQC computational workflow is organized into three
+complementary modules, integrating molecular mechanics,
+semiempirical methods, and quantum chemical calculations.
+
+Each module can be executed independently, allowing users
+to customize the computational workflow according to their
+research objectives.
+
 ```mermaid
 flowchart TD
-    A[Molecular Input] --> B[Structure Preparation]
-    B --> C[Molecular Mechanics]
-    C --> D[xTB Geometry Optimization]
-    D --> E[Quantum Chemical Calculations]
-    E --> F[Electronic Properties]
-    F --> G[Structured Output]
+
+    A["Molecular Dataset<br/>CSV / XLSX — SMILES"]
+
+    subgraph M1["Module I — Molecular Preparation"]
+        B["Open Babel<br/>Structure Preparation"]
+        C["MMFF94<br/>Molecular Mechanics"]
+        D["xTB<br/>Semiempirical Geometry Optimization"]
+
+        B --> C --> D
+    end
+
+    E["Optimized XYZ Files"]
+
+    subgraph M2["Module II — Quantum Chemistry"]
+        F["Psi4"]
+        G["Geometry Optimization"]
+        H["Single-Point Calculation"]
+        I["Electronic Properties<br/>and RESP Charges"]
+
+        F --> G
+        F --> H
+        G --> I
+        H --> I
+    end
+
+    subgraph M3["Module III — File Conversion"]
+        J["Open Babel<br/>MOL2 Generation"]
+        K["Atomic Charge Assignment"]
+
+        J --> K
+    end
+
+    L["Computational Output<br/>XYZ · MOL2 · JSON · CHARGES · LOG"]
+
+    A --> B
+    D --> E
+    E --> F
+    I --> J
+    K --> L
+
+    classDef preparation fill:#3776AB,color:#fff,stroke:#245580
+    classDef quantum fill:#16856B,color:#fff,stroke:#10634F
+    classDef conversion fill:#7952B3,color:#fff,stroke:#563D7C
+    classDef files fill:#64748B,color:#fff,stroke:#475569
+
+    class B,C,D preparation
+    class F,G,H,I quantum
+    class J,K conversion
+    class A,E,L files
 ```
+
+### Module I — Molecular Preparation
+
+Molecular structures are prepared from SMILES representations
+using Open Babel. Hydrogen atoms are added, and molecular
+mechanics optimization is performed using the MMFF94 force field,
+followed by semiempirical geometry optimization with xTB.
+
+### Module II — Quantum Chemistry
+
+Molecular geometries are processed using Psi4, allowing geometry
+optimization or single-point energy calculations with user-defined
+computational methods and basis sets.
+
+Electronic properties and RESP atomic charges are calculated
+and exported into structured output files.
+
+### Module III — File Conversion
+
+Molecular geometries in XYZ format are converted into MOL2 files
+using Open Babel. Externally calculated atomic charges are assigned
+to the corresponding atoms in the resulting molecular structures.
+
 
 ## Computational Tools
 
