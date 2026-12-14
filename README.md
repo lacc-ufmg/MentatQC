@@ -1,83 +1,98 @@
-# (Repositório Base)
+# MentatQC
 
-(Descrição do projeto.)
+<div align="center">
 
-## Estrutura de pastas
+## Automated Computational Chemistry Framework
 
-As pastas são estruturadas assim:
-```plain
-.
-├── code/
-├── data/
-│   ├── clean/
-│   └── raw/
-├── doc/
-│   ├── meetings/
-│   ├── notes/
-│   ├── reports/
-│   └── resources/
-├── include/
-├── results/
-│   ├── figures/
-│   └── pictures/
-├── temp/
-│   ├── cache/
-│   ├── debug/
-│   ├── log/
-│   └── visualization/
-├── .gitignore
-├── environment.yml
-├── LICENSE
-└── README.md
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+![Open Babel](https://img.shields.io/badge/Open%20Babel-555555?style=for-the-badge)
+![xTB](https://img.shields.io/badge/xTB-7952B3?style=for-the-badge)
+![Psi4](https://img.shields.io/badge/Psi4-007F86?style=for-the-badge)
+
+*Molecular Modeling | Quantum Chemistry | Workflow Automation*
+
+</div>
+
+---
+
+## Overview
+
+MentatQC is a modular computational chemistry framework designed
+to automate molecular structure preparation, geometry optimization,
+and electronic structure calculations.
+
+By integrating established computational chemistry tools into a
+unified workflow, MentatQC aims to improve efficiency,
+reproducibility, and standardization in molecular modeling studies.
+
+The framework was developed to facilitate computational studies
+involving molecular systems, reducing manual intervention and
+providing a systematic approach to computational chemistry workflows.
+
+## Key Features
+
+- Automated molecular structure preparation.
+- Molecular geometry optimization.
+- Integration with Open Babel, xTB, and Psi4.
+- Semiempirical and quantum chemical calculations.
+- Automated extraction of molecular properties.
+- Modular computational architecture.
+- Standardized input and output files.
+- Reproducible computational workflows.
+
+## Computational Workflow
+
+```mermaid
+flowchart TD
+    A[Molecular Input] --> B[Structure Preparation]
+    B --> C[Molecular Mechanics]
+    C --> D[xTB Geometry Optimization]
+    D --> E[Quantum Chemical Calculations]
+    E --> F[Electronic Properties]
+    F --> G[Structured Output]
 ```
 
-Em que:
+## Computational Tools
 
-- `code/`: Contém o código fonte do projeto, organizado em subpastas por funcionalidade.
-- `data/`: Armazena os dados utilizados pelo projeto, divididos em dados brutos (`raw`) e limpos (`clean`). NÃO DEVE SER EDITADO NUNCA.
-- `doc/`: Documentação do projeto, incluindo atas de reuniões (`meetings/`), notas de pesquisa (`notes/`), relatórios e o texto final da pesquisa (`reports/`) e bibliografia de referência ou recursos adicionais de terceiros (`resources/`).
-- `include/`: Código de terceiros para ser incluído no projeto.
-- `results/`: Armazena os resultados do projeto, como gráficos (`figures`) e imagens gerais (`pictures`) que não sejam gráficos, como diagramas, etc.
-- `temp/`: Arquivos temporários gerados durante a execução do projeto. Este é o local inicial para criar arquivos que servirão apenas de teste rápido. Também é onde seu programa deve salvar arquivos destinados à visualização do código (`visualization`), arquivos de depuração (`debug`), logs para serem analisados (`log`) e também possíveis arquivos de `cache`, como, por exemplo, modelos treinados.
-- `.gitignore`: arquivo que configura as extensões de arquivos que serão ignoradas pelo [Git](https://git-scm.com/), sistema de versão de códigos que você deve usar.
-- `environment.yml`: Configuração do [ambiente Conda](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
-- `README.md`: Este arquivo, que fornece uma visão geral do repositório.
+| Software | Application |
+|---|---|
+| Open Babel | Molecular structure preparation and file conversion |
+| xTB | Semiempirical geometry optimization |
+| Psi4 | Quantum chemical calculations |
+| Python | Workflow automation and data processing |
 
-## Instalação e Configuração do Ambiente
+## Installation
 
-Depois de clonar o repositório, siga as etapas abaixo para configurar o ambiente de desenvolvimento.
+Installation instructions will be provided here.
 
-1. **Verifique se o Conda está instalado**
+## Usage
 
-Abra o terminal e digite:
-```shell
-conda --version
-```
+Execution instructions and examples will be provided here.
 
-Se o Conda estiver instalado corretamente, você verá a versão do conda exibida. Se não, você precisará instalar o Conda.
+## Scientific Applications
 
-2. **Carregue o ambiente existente**
+MentatQC is designed to support computational studies in areas
+such as:
 
-Navegue até o diretório do projeto onde o arquivo `environment.yml` está localizado. Use o seguinte comando para criar um novo ambiente conda a partir do arquivo `environment.yml`:
+- Molecular modeling.
+- Quantum chemistry.
+- Computational drug discovery.
+- Molecular property calculations.
+- Structure–activity relationship studies.
 
-```shell
-conda env create -f environment.yml
-```
+## Citation
 
-Isso criará um novo ambiente conda com todas as dependências necessárias para o projeto.
+Citation information will be provided here.
 
-3. **Ative o ambiente**
+## Author
 
-Para ativar o ambiente, use o comando:
+**João Pedro Gallo Almeida do Val**
 
-```shell
-conda activate myenv
-```
+Department of Chemistry  
+Federal University of Minas Gerais (UFMG)  
+Brazil
 
-Substitua "myenv" pelo nome do ambiente que foi criado a partir do arquivo `environment.yml`.
+## Acknowledgments
 
-Agora você está pronto para iniciar o desenvolvimento do projeto. Lembre-se de manter o ambiente ativado enquanto estiver trabalhando no projeto (ele desativará se você fechar o terminal). Quando terminar, você pode desativar o ambiente com o comando `conda deactivate` (ou apenas fechar o terminal).
-
-## Como executar
-
-(Instruções detalhadas para a execução do programa.)
+Federal University of Minas Gerais — UFMG.
