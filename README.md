@@ -9,7 +9,7 @@
 ![Open Babel](https://img.shields.io/badge/Open%20Babel-555555?style=for-the-badge)
 ![xTB](https://img.shields.io/badge/xTB-7952B3?style=for-the-badge)
 ![Psi4](https://img.shields.io/badge/Psi4-007F86?style=for-the-badge)
-
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 *Molecular Modeling | Quantum Chemistry | Workflow Automation*
 
 </div>
@@ -128,3 +128,9 @@ Brazil
 ## Acknowledgments
 
 Federal University of Minas Gerais — UFMG.
+## License
+
+MentatQC is free and open-source software distributed under the
+GNU General Public License v3.0 (GPL-3.0).
+
+See the [LICENSE](LICENSE) file for further details.
