@@ -166,6 +166,27 @@ Molecular geometries in XYZ format are converted into MOL2 files
 using Open Babel. Externally calculated atomic charges are assigned
 to the corresponding atoms in the resulting molecular structures.
 
+## Repository Structure
+
+```text
+MentatQC/
+├── assets/                  # Logos and visual resources
+├── docs/                    # Technical documentation
+├── examples/                # Input files and practical examples
+├── source/                  # Python source code
+├── environment.yml          # Computational environment
+├── .gitattributes           # Git attributes
+├── .gitignore               # Git exclusion rules
+├── LICENSE                  # GNU General Public License v3.0
+└── README.md                # Project documentation
+```
+
+| Directory | Description |
+|---|---|
+| `assets/` | Logos, diagrams, and visual resources. |
+| `docs/` | Technical documentation and user guides. |
+| `examples/` | Molecular datasets and practical examples. |
+| `source/` | Source code and computational modules. |
 
 ## Computational Tools
 
@@ -178,39 +199,89 @@ to the corresponding atoms in the resulting molecular structures.
 
 ## Installation
 
-### Prerequisites
+## Installation
 
-- Linux or Windows Subsystem for Linux (WSL)
-- Git
-- Miniforge with Mamba
+### System Requirements
 
-### Clone the repository
+- Linux or Windows Subsystem for Linux (WSL).
+- Git.
+- Miniforge with Mamba (recommended) or Conda.
+
+### Step 1 — Install Miniforge
+
+Download and install Miniforge from the official repository:
+
+[Miniforge — Official Repository](https://github.com/conda-forge/miniforge)
+
+### Step 2 — Clone the Repository
 
 ```bash
 git clone https://github.com/lacc-ufmg/MentatQC.git
 cd MentatQC
 ```
 
-### Create the computational environment
+### Step 3 — Create the Computational Environment
+
+Using Mamba (recommended):
 
 ```bash
 mamba env create -f environment.yml
 ```
 
-### Activate the environment
+Alternatively, using Conda:
+
+```bash
+conda env create -f environment.yml
+```
+
+### Step 4 — Activate the Environment
 
 ```bash
 mamba activate Mentat
 ```
 
-### Verify the installation
+Alternatively:
+
+```bash
+conda activate Mentat
+```
+
+### Step 5 — Verify the Installation
+
+Verify that the main computational tools are available:
 
 ```bash
 python --version
+obabel -V
 xtb --version
 psi4 --version
-obabel -V
 ```
+
+### Computational Dependencies
+
+| Software | Version | Application |
+|---|---|---|
+| Python | 3.12.3 | Workflow automation |
+| Open Babel | 3.1.1 | Molecular preparation and file conversion |
+| xTB | 6.7.1 | Semiempirical calculations |
+| Psi4 | 1.9.1 | Quantum chemical calculations |
+| RDKit | 2025.03.2 | Cheminformatics |
+| RESP | 1.0 | Atomic charge calculation |
+| NumPy | 1.26.4 | Numerical calculations |
+| Pandas | 2.2.3 | Data processing |
+| SciPy | 1.12.0 | Scientific computing |
+
+All computational dependencies are specified in the
+`environment.yml` file to support reproducibility.
+
+> [!NOTE]
+> The current computational environment is intended for Linux
+> and Windows Subsystem for Linux (WSL). Native Windows and
+> macOS compatibility have not yet been validated.
+
+> [!IMPORTANT]
+> Activate the Mentat environment before executing any
+> computational module.
 
 ## Usage
 
