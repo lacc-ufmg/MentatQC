@@ -188,17 +188,6 @@ MentatQC/
 | `examples/` | Molecular datasets and practical examples. |
 | `source/` | Source code and computational modules. |
 
-## Computational Tools
-
-| Software | Application |
-|---|---|
-| Open Babel | Molecular structure preparation and file conversion |
-| xTB | Semiempirical geometry optimization |
-| Psi4 | Quantum chemical calculations |
-| Python | Workflow automation and data processing |
-
-## Installation
-
 ## Installation
 
 ### System Requirements
