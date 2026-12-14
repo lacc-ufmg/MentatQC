@@ -356,7 +356,7 @@ and RESP atomic charge estimation.
 | Argument | Description |
 |---|---|
 | `-i`, `--input_file` | Input geometry in XYZ or MOPAC output format. |
-| `--basis` | Basis set used in the calculation. |
+| `-b`, `--basis` | Basis set used in the calculation. |
 | `-m`, `--metodo` | Quantum chemical method. |
 | `-t`, `--threads` | Number of computational threads. |
 | `-o`, `--output_dir` | Output directory. |
