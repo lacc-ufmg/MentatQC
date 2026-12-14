@@ -2,26 +2,19 @@
   <img src="assets/logo.png" alt="MentatQC Logo" width="350">
 </p>
 
-<h1 align="center">MentatQC</h1>
-
-<p align="center">
-  <strong>Automated Computational Chemistry Framework</strong>
-</p>
-
-
-
-
-## Automated Computational Chemistry Framework
+<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Conda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 ![Open Babel](https://img.shields.io/badge/Open%20Babel-555555?style=for-the-badge)
 ![xTB](https://img.shields.io/badge/xTB-7952B3?style=for-the-badge)
 ![Psi4](https://img.shields.io/badge/Psi4-007F86?style=for-the-badge)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue?style=for-the-badge)](LICENSE)
+
 *Molecular Modeling | Quantum Chemistry | Workflow Automation*
 
 </div>
+
 
 ---
 
