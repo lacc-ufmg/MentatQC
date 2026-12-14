@@ -526,35 +526,166 @@ Drug Discovery.*
 Users employing this dataset in their research are encouraged
 to cite the associated publication.
 
+## Input and Output Files
+
+MentatQC supports standard molecular file formats and structured
+data files commonly used in computational chemistry.
+
+### Supported Input Formats
+
+| Format | Extension | Description |
+|---|---|---|
+| CSV | `.csv` | Molecular datasets containing identifiers and SMILES. |
+| Excel | `.xlsx` | Molecular datasets in spreadsheet format. |
+| XYZ | `.xyz` | Cartesian molecular coordinates. |
+| MOPAC Output | `.out` | Molecular geometries from MOPAC calculations. |
+| Atomic Charges | `.charges`, `.txt` | Atomic partial charges. |
+
+### Generated Output Formats
+
+| Format | Extension | Description |
+|---|---|---|
+| XYZ | `.xyz` | Molecular geometries. |
+| MOL2 | `.mol2` | Molecular structures with atomic partial charges. |
+| JSON | `.json` | Calculated electronic properties. |
+| Atomic Charges | `.charges` | RESP atomic charges. |
+| ESP Grid | `_grid.dat` | Electrostatic potential grid coordinates. |
+| ESP Values | `_grid_esp.dat` | Electrostatic potential values. |
+| Log | `.log` | xTB computational records. |
+
+These formats facilitate interoperability with external
+computational chemistry software, molecular visualization
+tools, and subsequent data analysis workflows.
+
 ## Scientific Applications
 
-MentatQC is designed to support computational studies in areas
-such as:
+MentatQC is designed to support computational chemistry research
+across different scientific domains.
+
+Potential applications include:
 
 - Molecular modeling.
-- Quantum chemistry.
-- Computational drug discovery.
-- Molecular property calculations.
-- Structure–activity relationship studies.
+- Computational medicinal chemistry.
+- Computer-aided drug design (CADD).
+- Quantitative structure–activity relationship (QSAR) studies.
+- Molecular electronic property analysis.
+- Structure–property relationship investigations.
+- Molecular dataset preparation for machine learning.
+- High-throughput molecular calculations.
+- Molecular descriptor generation workflows.
+- Atomic partial charge calculations.
+- Computational chemistry education.
+
+The modular architecture allows MentatQC to be integrated into
+different computational workflows according to specific
+research requirements.
+## Development Roadmap
+
+MentatQC is under active development, with ongoing efforts
+to improve its computational capabilities, usability,
+reproducibility, and accessibility.
+
+### Implemented Features
+
+- [x] Molecular dataset processing from CSV and XLSX files.
+- [x] Molecular preparation using Open Babel.
+- [x] Molecular mechanics optimization using MMFF94.
+- [x] Semiempirical geometry optimization using xTB.
+- [x] Quantum chemical calculations using Psi4.
+- [x] Electronic property extraction.
+- [x] RESP atomic charge calculations.
+- [x] MOL2 file generation.
+- [x] Computational environment configuration.
+- [x] Scientific case study and example datasets.
+
+### Ongoing Development
+
+- [ ] Executable application.
+- [ ] Standardization of command-line arguments.
+- [ ] Improved computational error handling.
+- [ ] Automated validation of input and output files.
+- [ ] Comprehensive technical documentation.
+
+### Future Perspectives
+
+- [ ] Unified command-line interface (CLI).
+- [ ] Fully integrated computational workflow.
+- [ ] Automated computational testing.
+- [ ] High-performance computing (HPC) integration.
+- [ ] Containerized distribution using Apptainer.
+- [ ] Expanded computational methods and properties.
+- [ ] Cross-platform compatibility.
+- [ ] Versioned software releases.
+
+Contributions, suggestions, and bug reports are welcome
+through the GitHub Issues section.
 
 ## Citation
 
-Citation information will be provided here.
+A scientific publication describing the development,
+methodology, and computational capabilities of MentatQC
+is currently planned.
 
-## Author
+Until the associated publication becomes available,
+please cite the software using the information provided
+in the [CITATION.cff](CITATION.cff) file..
+
+## Authors and Contributors
+
+### Lead Developer
 
 **João Pedro Gallo Almeida do Val**
 
 Department of Chemistry  
-Federal University of Minas Gerais (UFMG)  
-Brazil
+Federal University of Minas Gerais (UFMG), Brazil
+
+### Scientific Supervisor
+
+**João Paulo Ataíde Martins**
+
+Department of Chemistry  
+Federal University of Minas Gerais (UFMG), Brazil
+
+### Contributors
+
+- **[Contributor Name]** — Executable application development.
+
+### Research Group
+
+MentatQC is developed within the LACC research group
+at the Department of Chemistry, Federal University of
+Minas Gerais (UFMG), Brazil.
 
 ## Acknowledgments
 
-Federal University of Minas Gerais — UFMG.
+The developers gratefully acknowledge the institutional and
+scientific support provided by the Department of Chemistry (DQ)
+and the Graduate Program in Chemistry (PPGQ) of the Federal
+University of Minas Gerais (UFMG), Brazil.
+
+The developers also acknowledge the financial support provided
+by the following Brazilian research funding agencies:
+
+- Coordination for the Improvement of Higher Education
+  Personnel (CAPES).
+- National Council for Scientific and Technological
+  Development (CNPq).
+- Minas Gerais Research Foundation (FAPEMIG).
+
+Special thanks are extended to the scientific community
+responsible for the development and maintenance of the
+open-source computational tools integrated into MentatQC,
+particularly Open Babel, xTB, Psi4, and RESP.
+
 ## License
 
-MentatQC is free and open-source software distributed under the
-GNU General Public License v3.0 (GPL-3.0).
+MentatQC is distributed under the GNU General Public License
+v3.0 (GPL-3.0).
 
 See the [LICENSE](LICENSE) file for further details.
+
+---
+
+<p align="center">
+    Developed at LACC — UFMG, Brazil
+</p>
