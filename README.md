@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="assets/logo.png" alt="MentatQC Logo" width="350">
+</p>
+
+<h1 align="center">MentatQC</h1>
+
+<p align="center">
+  <strong>Automated Computational Chemistry Framework</strong>
+</p>
 # MentatQC
 
 <div align="center">
